@@ -1,4 +1,4 @@
-# 🐾 Hệ thống Máy cho Thú cưng Ăn Thông minh (Smart Pet Feeder IoT)
+# 🐾 Hệ thống Máy cho thú cưng ăn
 
 ![ESP32](https://img.shields.io/badge/ESP32-PlatformIO-blue?logo=espressif)
 ![Wokwi](https://img.shields.io/badge/Simulation-Wokwi-green)
