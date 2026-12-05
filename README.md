@@ -25,34 +25,7 @@
 ---
 
 ## 🏗️ Kiến trúc hệ thống (4 tầng)
-
-```mermaid
-flowchart LR
-    subgraph L1["Tầng 1: Thiết bị (Wokwi & ESP32)"]
-        HX711["Cảm biến HX711<br/>(Cân lai + Cân ảo)"]
-        ESP32["ESP32 Firmware<br/>(FSM 3 trạng thái)"]
-        ACT["Servo (Van xả) & LED"]
-        HX711 --> ESP32 --> ACT
-    end
-
-    subgraph L2["Tầng 2: Truyền thông"]
-        MQTT["HiveMQ Cloud<br/>MQTTS (TLS :8883)"]
-    end
-
-    subgraph L3["Tầng 3: Xử lý & Lưu trữ"]
-        NR["Node-RED Middleware<br/>(Context, Hẹn giờ, Cảnh báo)"]
-        DB[("SQLite<br/>feeder_history.db")]
-        NR <--> DB
-    end
-
-    subgraph L4["Tầng 4: Ứng dụng"]
-        UI["Node-RED Dashboard<br/>(HTTP Basic Auth)"]
-    end
-
-    ESP32 <-->|"JSON Uplink / Plain Text Downlink"| MQTT
-    MQTT <--> NR
-    NR <--> UI
-```
+<img width="886" height="707" alt="image" src="https://github.com/user-attachments/assets/0cb8a12b-42dc-4fd2-b416-79227ae7741b" />
 
 ---
 
@@ -95,13 +68,10 @@ flowchart LR
 ---
 
 ## 📸 Giao diện & Minh họa
-
-<!-- Thay đường dẫn ảnh chụp màn hình thực tế của nhóm vào thư mục assets/ -->
-| Giao diện Web Dashboard | Mô phỏng mạch trên Wokwi |
-| :---: | :---: |
-| <img width="941" height="910" alt="image" src="https://github.com/user-attachments/assets/62683651-0aad-4d68-9728-cc0d906b1477" />
- | <img width="657" height="462" alt="image" src="https://github.com/user-attachments/assets/6fbf6f6f-989e-4492-8966-a0305551e1c4" />|
-
+**Giao diện Web Dashboard:**
+| <img width="941" height="910" alt="image" src="https://github.com/user-attachments/assets/62683651-0aad-4d68-9728-cc0d906b1477" 
+**Mô phỏng mạch trên Wokw:**
+| <img width="657" height="462" alt="image" src="https://github.com/user-attachments/assets/6fbf6f6f-989e-4492-8966-a0305551e1c4" />|
 **Luồng xử lý Node-RED:**
 <img width="1376" height="800" alt="image" src="https://github.com/user-attachments/assets/2b2f7664-86ef-4cca-b5de-0ed908d002a7" />
 
