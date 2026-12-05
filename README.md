@@ -99,7 +99,8 @@ flowchart LR
 <!-- Thay đường dẫn ảnh chụp màn hình thực tế của nhóm vào thư mục assets/ -->
 | Giao diện Web Dashboard | Mô phỏng mạch trên Wokwi |
 | :---: | :---: |
-| ![Dashboard](assets/dashboard.png) | ![Wokwi](assets/wokwi.png) |
+| <img width="934" height="914" alt="image" src="https://github.com/user-attachments/assets/84ef3067-2292-4724-b1e0-9952ff006058" />
+ | ![Wokwi](assets/wokwi.png) |
 
 **Luồng xử lý Node-RED:**
 ![Node-RED Flow](assets/nodered_flow.png)
