@@ -71,7 +71,7 @@
 **Giao diện Web Dashboard:**
 <img width="941" height="910" alt="image" src="https://github.com/user-attachments/assets/62683651-0aad-4d68-9728-cc0d906b1477" />
 <br>
-**Mô phỏng mạch trên Wokw:**
+**Mô phỏng mạch trên Wokwi:**
 <br>
 <img width="657" height="462" alt="image" src="https://github.com/user-attachments/assets/6fbf6f6f-989e-4492-8966-a0305551e1c4" />
 <br>
@@ -127,23 +127,15 @@ smart-pet-feeder-iot/
 
 ## 🧪 Kịch bản kiểm thử chính
 
-| STT | Kịch bản | Kết quả mong đợi | Trạng thái |
+| STT | Kịch bản | Kết quả mong đợi | 
 | :-: | :--- | :--- | :---: |
-| 1 | Xác thực truy cập Dashboard | Yêu cầu nhập tài khoản/mật khẩu qua `HTTP Basic Auth` | ✅ Đạt |
-| 2 | Xả định lượng (`10g` / `20g`) | Van mở $90^\circ$, nhịp Telemetry `1s/lần`, đủ mức tự đóng và nghỉ `3s` | ✅ Đạt |
-| 3 | Chống tràn khay (`>= 50g`) | Từ chối mở van, đẩy cảnh báo `WARNING_FULL` lên Dashboard | ✅ Đạt |
-| 4 | Cảnh báo khay cạn (`<= 9g`) | Hiển thị `EMPTY_WARNING` đúng 1 lần duy nhất (không spam) | ✅ Đạt |
-| 5 | Hẹn giờ thông minh (`07:00/12:00/18:00`) | Chỉ xả khi khay `< 40g`, tự bỏ qua nếu khay `>= 40g` | ✅ Đạt |
-| 6 | Giả lập kẹt động cơ (`JAM`) | Tự đóng van sau `8s`, khóa khung cảnh báo `ERROR_JAMMED` | ✅ Đạt |
-| 7 | Lưu trữ & Khôi phục SQLite | Lưu chuẩn giờ `UTC+7`, nạp lại `200` điểm biểu đồ khi khởi động lại | ✅ Đạt |
-
----
-
-## 🔐 Lưu ý bảo mật & Hướng phát triển
-
-- **Nâng cấp bảo mật truyền tải:** Thay thế `espClient.setInsecure()` bằng xác thực chứng chỉ gốc **Root CA** của HiveMQ Cloud để chống tấn công trung gian (MITM).
-- **Lịch hẹn giờ động trên giao diện:** Bổ sung mục chọn giờ cho ăn trực tiếp trên Dashboard (lưu cấu hình xuống SQLite) để chủ nuôi tùy chỉnh linh hoạt không cần sửa luồng Node-RED.
-- **Triển khai phần cứng & máy chủ thực tế:** Lắp đặt Load Cell `1kg` cùng cơ cấu trục vít, bổ sung cảm biến siêu âm `HC-SR04` đo lượng hạt còn trong bình chứa, gửi thông báo qua Telegram/Email và đưa Node-RED lên Raspberry Pi/VPS chạy HTTPS 24/7.
+| 1 | Xác thực truy cập Dashboard | Yêu cầu nhập tài khoản/mật khẩu qua `HTTP Basic Auth` | 
+| 2 | Xả định lượng (`10g` / `20g`) | Van mở $90^\circ$, nhịp Telemetry `1s/lần`, đủ mức tự đóng và nghỉ `3s` | 
+| 3 | Chống tràn khay (`>= 50g`) | Từ chối mở van, đẩy cảnh báo `WARNING_FULL` lên Dashboard | 
+| 4 | Cảnh báo khay cạn (`<= 9g`) | Hiển thị `EMPTY_WARNING` đúng 1 lần duy nhất (không spam) | 
+| 5 | Hẹn giờ thông minh (`07:00/12:00/18:00`) | Chỉ xả khi khay `< 40g`, tự bỏ qua nếu khay `>= 40g` | 
+| 6 | Giả lập kẹt động cơ (`JAM`) | Tự đóng van sau `8s`, khóa khung cảnh báo `ERROR_JAMMED` | 
+| 7 | Lưu trữ & Khôi phục SQLite | Lưu chuẩn giờ `UTC+7`, nạp lại `200` điểm biểu đồ khi khởi động lại | 
 
 ---
 
