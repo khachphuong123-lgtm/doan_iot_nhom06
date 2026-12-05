@@ -69,7 +69,7 @@
 
 ## 📸 Giao diện & Minh họa
 **Giao diện Web Dashboard:**
-| <img width="941" height="910" alt="image" src="https://github.com/user-attachments/assets/62683651-0aad-4d68-9728-cc0d906b1477" 
+| <img width="941" height="910" alt="image" src="https://github.com/user-attachments/assets/62683651-0aad-4d68-9728-cc0d906b1477" />|
 **Mô phỏng mạch trên Wokw:**
 | <img width="657" height="462" alt="image" src="https://github.com/user-attachments/assets/6fbf6f6f-989e-4492-8966-a0305551e1c4" />|
 **Luồng xử lý Node-RED:**
