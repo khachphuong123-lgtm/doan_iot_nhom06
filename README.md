@@ -137,6 +137,7 @@ smart-pet-feeder-iot/
 | 6 | Giả lập kẹt động cơ (`JAM`) | Tự đóng van sau `8s`, khóa khung cảnh báo `ERROR_JAMMED` | 
 | 7 | Lưu trữ & Khôi phục SQLite | Lưu chuẩn giờ `UTC+7`, nạp lại `200` điểm biểu đồ khi khởi động lại | 
 
+
 ---
 
 ## 👥 Thành viên thực hiện (Nhóm 06)
