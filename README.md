@@ -128,15 +128,14 @@ smart-pet-feeder-iot/
 ## 🧪 Kịch bản kiểm thử chính
 
 | STT | Kịch bản | Kết quả mong đợi | 
-| :-: | :--- | :--- | :---: |
+| :-: | :--- | :--- | 
 | 1 | Xác thực truy cập Dashboard | Yêu cầu nhập tài khoản/mật khẩu qua `HTTP Basic Auth` | 
 | 2 | Xả định lượng (`10g` / `20g`) | Van mở $90^\circ$, nhịp Telemetry `1s/lần`, đủ mức tự đóng và nghỉ `3s` | 
 | 3 | Chống tràn khay (`>= 50g`) | Từ chối mở van, đẩy cảnh báo `WARNING_FULL` lên Dashboard | 
 | 4 | Cảnh báo khay cạn (`<= 9g`) | Hiển thị `EMPTY_WARNING` đúng 1 lần duy nhất (không spam) | 
 | 5 | Hẹn giờ thông minh (`07:00/12:00/18:00`) | Chỉ xả khi khay `< 40g`, tự bỏ qua nếu khay `>= 40g` | 
-| 6 | Giả lập kẹt động cơ (`JAM`) | Tự đóng van sau `8s`, khóa khung cảnh báo `ERROR_JAMMED` | 
-| 7 | Lưu trữ & Khôi phục SQLite | Lưu chuẩn giờ `UTC+7`, nạp lại `200` điểm biểu đồ khi khởi động lại | 
-
+| 6 | Giả lập kẹt động cơ (`JAM`) | Tự đóng van sau `8s`, khóa khung cảnh báo `ERROR_JAMMED` |
+| 7 | Lưu trữ & Khôi phục SQLite | Lưu chuẩn giờ `UTC+7`, nạp lại `200` điểm biểu đồ khi khởi động lại |
 
 ---
 
