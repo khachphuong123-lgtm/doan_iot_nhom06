@@ -1,0 +1,1380 @@
+[
+    {
+        "id": "feeder_tab_t5",
+        "type": "tab",
+        "label": "Tuan 5 - Smart Feeder Middleware",
+        "disabled": false,
+        "info": "Middleware cho he thong May cho thu cung an"
+    },
+    {
+        "id": "tls_config_feeder",
+        "type": "tls-config",
+        "name": "TLS Insecure",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "hivemq_broker_cfg",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Cloud Serverless",
+        "broker": "0694b5df33a14accb0faf487c2d69f4e.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_config_feeder",
+        "clientid": "NodeRED-Client-Tuan5",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "7704ee7c66f01e55",
+        "type": "tls-config",
+        "name": "TLS-HiveMQ",
+        "certType": "files",
+        "cert": "",
+        "key": "",
+        "p12": "",
+        "p12name": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "0694b5df33a14accb0faf487c2d69f4e.s1.eu.hivemq.cloud",
+        "verifyservercert": false,
+        "alpnprotocol": "",
+        "certEnv": "",
+        "keyEnv": "",
+        "caEnv": ""
+    },
+    {
+        "id": "c1d85e2164216d6c",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "0694b5df33a14accb0faf487c2d69f4e.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "7704ee7c66f01e55",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "dc2693481b8928b3",
+        "type": "ui_tab",
+        "name": "MÁY CHO THÚ CƯNG ĂN",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "6e176064da939be4",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-custom",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#84b179",
+                "baseFont": "Gill Sans,Geneva,sans-serif",
+                "edited": false,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#84b179",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#4B7930",
+                    "value": "#84b179",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#84b179",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#b0cda9",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#84b179",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 1,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "36e9333872222e88",
+        "type": "ui_group",
+        "name": "BẢNG ĐIỀU KHIỂN",
+        "tab": "dc2693481b8928b3",
+        "order": 1,
+        "disp": true,
+        "width": 16,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "650c5260953429da",
+        "type": "ui_group",
+        "name": "THÔNG BÁO",
+        "tab": "dc2693481b8928b3",
+        "order": 4,
+        "disp": true,
+        "width": 16,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ecde43ec64d43489",
+        "type": "ui_group",
+        "name": "TRẠNG THÁI",
+        "tab": "dc2693481b8928b3",
+        "order": 2,
+        "disp": true,
+        "width": "16",
+        "collapse": true,
+        "className": ""
+    },
+    {
+        "id": "f148b4615d232b32",
+        "type": "ui_group",
+        "name": "THỐNG KÊ TIÊU THỤ",
+        "tab": "dc2693481b8928b3",
+        "order": 3,
+        "disp": true,
+        "width": "16",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "a1b68888e2b60df5",
+        "type": "sqlitedb",
+        "db": "D:\\IoT\\feeder_history.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "81c65c08cf0239e8",
+        "type": "ui_tab",
+        "name": "LỊCH SỬ LOG",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "7f8471dc4457c0f5",
+        "type": "ui_group",
+        "name": "NHẬT KÝ HOẠT ĐỘNG",
+        "tab": "81c65c08cf0239e8",
+        "order": 2,
+        "disp": true,
+        "width": 16,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2d3510694ef896d5",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "ecde43ec64d43489",
+        "order": 2,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "a4160d8681b4fd28",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "ecde43ec64d43489",
+        "order": 3,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "ddf01cf5f61ec605",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "ecde43ec64d43489",
+        "order": 4,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "a050b69dc8e48f74",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "f148b4615d232b32",
+        "order": 2,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "d5019fa84ff4894c",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "f148b4615d232b32",
+        "order": 3,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "6e52886f875ee3ad",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "f148b4615d232b32",
+        "order": 4,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "3d54c7e33f3aa80d",
+        "type": "ui_spacer",
+        "z": "feeder_tab_t5",
+        "name": "spacer",
+        "group": "f148b4615d232b32",
+        "order": 5,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "mqtt_in_telemetry",
+        "type": "mqtt in",
+        "z": "feeder_tab_t5",
+        "name": "Nhận Telemetry",
+        "topic": "nhom06/maychoan/dulieu",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "c1d85e2164216d6c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 320,
+        "wires": [
+            [
+                "json_parser"
+            ]
+        ]
+    },
+    {
+        "id": "json_parser",
+        "type": "json",
+        "z": "feeder_tab_t5",
+        "name": "Parse JSON",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 330,
+        "y": 320,
+        "wires": [
+            [
+                "fn_update_context",
+                "4a920471509f8dc3",
+                "fn_format_log",
+                "8f44c3b97639cfdc",
+                "54ea5c9d79d8f619",
+                "585c1ed1bec24ce9"
+            ]
+        ]
+    },
+    {
+        "id": "fn_update_context",
+        "type": "function",
+        "z": "feeder_tab_t5",
+        "name": "Lưu State vào Context",
+        "func": "// Kiểm tra xem bản tin gửi lên có chứa dữ liệu 'weight' không\nif (msg.payload && typeof msg.payload.weight !== 'undefined') {\n    // Lưu mức cân nặng hiện tại vào biến 'currentWeight' trong bộ nhớ Flow\n    flow.set(\"currentWeight\", msg.payload.weight);\n    node.status({ fill: \"green\", shape: \"dot\", text: msg.payload.weight + \" g\" });\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 60,
+        "wires": [
+            [
+                "debug_node"
+            ]
+        ]
+    },
+    {
+        "id": "fn_format_log",
+        "type": "function",
+        "z": "feeder_tab_t5",
+        "name": "Tạo Dòng Log",
+        "func": "let now = new Date();\nlet timeStr = now.getFullYear() + \"-\" +\n    String(now.getMonth() + 1).padStart(2, '0') + \"-\" +\n    String(now.getDate()).padStart(2, '0') + \" \" +\n    String(now.getHours()).padStart(2, '0') + \":\" +\n    String(now.getMinutes()).padStart(2, '0') + \":\" +\n    String(now.getSeconds()).padStart(2, '0');\n\nlet logLine = \"\";\n\n// Phân loại 1: Dữ liệu Cảm biến/Cảnh báo từ ESP32 (Object JSON)\nif (typeof msg.payload === \"object\" && msg.payload.weight !== undefined) {\n    if (msg.payload.state === \"EMPTY_WARNING\") {\n        logLine = `[${timeStr}] [CẢNH BÁO] Khay cạn thức ăn! Khối lượng: ${msg.payload.weight}g\\n`;\n    } else {\n        logLine = `[${timeStr}] [CẢM BIẾN] Trạng thái: ${msg.payload.state} | Khối lượng: ${msg.payload.weight}g\\n`;\n    }\n}\n// Phân loại 2: Lệnh Điều khiển từ Nút bấm / Hẹn giờ (String)\nelse {\n    logLine = `[${timeStr}] [ĐIỀU KHIỂN] Hệ thống phát lệnh: ${msg.payload}\\n`;\n}\n\nmsg.payload = logLine;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1340,
+        "y": 320,
+        "wires": [
+            [
+                "file_write_log",
+                "debug_node"
+            ]
+        ]
+    },
+    {
+        "id": "file_write_log",
+        "type": "file",
+        "z": "feeder_tab_t5",
+        "name": "Lưu file log.txt",
+        "filename": "D:\\IoT\\feeder_history_log.txt",
+        "filenameType": "str",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "utf8",
+        "x": 1560,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "inject_scheduler",
+        "type": "inject",
+        "z": "feeder_tab_t5",
+        "name": "Bữa sáng (07:00)",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 07 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "XAHAT",
+        "payloadType": "str",
+        "x": 790,
+        "y": 540,
+        "wires": [
+            [
+                "fn_check_state_before_feed"
+            ]
+        ]
+    },
+    {
+        "id": "fn_check_state_before_feed",
+        "type": "function",
+        "z": "feeder_tab_t5",
+        "name": "Kiem tra State truoc khi xa",
+        "func": "// Lấy cân nặng hiện tại mà node \"Lưu State vào Context\" đã lưu\nlet currentWeight = flow.get(\"currentWeight\") || 0;\n\n// Nếu khay đã có từ 40g trở lên (được xem là đầy)\nif (currentWeight >= 40) {\n    // Tạo câu thông báo\n    msg.payload = \"⏰ Bỏ qua lịch hẹn: Đã đến giờ ăn nhưng khay vẫn còn đầy (\" + currentWeight + \"g)!\";\n\n    // Xuất thông báo ra cổng số 2, chặn cổng số 1\n    return [null, msg];\n} else {\n    // Nếu khay chưa đầy, cho phép lệnh xả hạt đi qua cổng số 1\n    // Giả sử lịch hẹn mặc định xả 20g\n    msg.payload = \"XAHAT:20\";\n    return [msg, null];\n}",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1180,
+        "y": 600,
+        "wires": [
+            [
+                "mqtt_out_command",
+                "debug_node",
+                "fn_format_log"
+            ],
+            [
+                "3b017b395b588a40",
+                "7765a81eb227ec8f",
+                "debug_node"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_command",
+        "type": "mqtt out",
+        "z": "feeder_tab_t5",
+        "name": "Gửi lệnh XAHAT",
+        "topic": "nhom06/maychoan/lenh",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "hivemq_broker_cfg",
+        "x": 1600,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "debug_node",
+        "type": "debug",
+        "z": "feeder_tab_t5",
+        "name": "Debug Console",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1560,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "d501e1b5a08a86ea",
+        "type": "ui_gauge",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "ecde43ec64d43489",
+        "order": 1,
+        "width": 14,
+        "height": 3,
+        "gtype": "gage",
+        "title": "KHỐI LƯỢNG HẠT",
+        "label": "gram",
+        "format": "{{msg.payload}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#acc5a6",
+            "#5c7057",
+            "#123f36"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 850,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "4a920471509f8dc3",
+        "type": "change",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.weight",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "Khối lượng",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 520,
+        "y": 740,
+        "wires": [
+            [
+                "d501e1b5a08a86ea",
+                "29edcad065f20cb6",
+                "c3cc6e67a9ddc08b"
+            ]
+        ]
+    },
+    {
+        "id": "29edcad065f20cb6",
+        "type": "debug",
+        "z": "feeder_tab_t5",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "94843ca86b73da6c",
+        "type": "inject",
+        "z": "feeder_tab_t5",
+        "name": "Bữa trưa (12:00)",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 12 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "XAHAT",
+        "payloadType": "str",
+        "x": 790,
+        "y": 600,
+        "wires": [
+            [
+                "fn_check_state_before_feed"
+            ]
+        ]
+    },
+    {
+        "id": "5aec6dd4600f4b65",
+        "type": "inject",
+        "z": "feeder_tab_t5",
+        "name": "Bữa tối (18:00)",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 18 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "XAHAT",
+        "payloadType": "str",
+        "x": 780,
+        "y": 660,
+        "wires": [
+            [
+                "fn_check_state_before_feed"
+            ]
+        ]
+    },
+    {
+        "id": "d314c52987a0c795",
+        "type": "ui_button",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "36e9333872222e88",
+        "order": 1,
+        "width": 4,
+        "height": 1,
+        "passthru": false,
+        "label": "Xả 10g",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#31AAA9",
+        "className": "",
+        "icon": "",
+        "payload": "XAHAT:10",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 820,
+        "y": 360,
+        "wires": [
+            [
+                "mqtt_out_command",
+                "fn_format_log"
+            ]
+        ]
+    },
+    {
+        "id": "a6d26af374cbfbb3",
+        "type": "ui_button",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "36e9333872222e88",
+        "order": 2,
+        "width": 4,
+        "height": 1,
+        "passthru": false,
+        "label": "Xả 20g",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#359FA0",
+        "className": "",
+        "icon": "",
+        "payload": "XAHAT:20",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 820,
+        "y": 400,
+        "wires": [
+            [
+                "mqtt_out_command",
+                "fn_format_log"
+            ]
+        ]
+    },
+    {
+        "id": "b7bc0118aeeab3a6",
+        "type": "ui_button",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "36e9333872222e88",
+        "order": 3,
+        "width": 4,
+        "height": 1,
+        "passthru": false,
+        "label": "Xả đầy",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#287A74",
+        "className": "",
+        "icon": "",
+        "payload": "XAHAT",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 820,
+        "y": 440,
+        "wires": [
+            [
+                "mqtt_out_command",
+                "fn_format_log"
+            ]
+        ]
+    },
+    {
+        "id": "caa311a5d7d9709a",
+        "type": "ui_button",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "36e9333872222e88",
+        "order": 4,
+        "width": 4,
+        "height": 1,
+        "passthru": false,
+        "label": "Thú cưng đã ăn (RESET)",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#4D8DBA",
+        "className": "",
+        "icon": "",
+        "payload": "RESET",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 770,
+        "y": 480,
+        "wires": [
+            [
+                "mqtt_out_command",
+                "fn_format_log"
+            ]
+        ]
+    },
+    {
+        "id": "f8ff8f7fad03d524",
+        "type": "mqtt in",
+        "z": "feeder_tab_t5",
+        "name": "Nhận Cảnh Báo",
+        "topic": "nhom06/maychoan/canhbao",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "c1d85e2164216d6c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 440,
+        "wires": [
+            [
+                "json_parser"
+            ]
+        ]
+    },
+    {
+        "id": "8f44c3b97639cfdc",
+        "type": "switch",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "property": "payload.state",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "ERROR_JAMMED",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "EMPTY_WARNING",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "WARNING_FULL",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 570,
+        "y": 200,
+        "wires": [
+            [
+                "0bcd73d0d8754e32"
+            ],
+            [
+                "025165be2a87bf86"
+            ],
+            [
+                "a2ab18fda2df4807"
+            ]
+        ]
+    },
+    {
+        "id": "0bcd73d0d8754e32",
+        "type": "change",
+        "z": "feeder_tab_t5",
+        "name": "Báo lỗi kẹt",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "LỖI KHẨN CẤP: Kẹt động cơ hoặc hết thức ăn! Đã tự động khóa van.",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 770,
+        "y": 140,
+        "wires": [
+            [
+                "95d8ee4237dfbf55",
+                "7765a81eb227ec8f"
+            ]
+        ]
+    },
+    {
+        "id": "95d8ee4237dfbf55",
+        "type": "ui_toast",
+        "z": "feeder_tab_t5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "#FF0000",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "CẢNH BÁO HỆ THỐNG",
+        "name": "",
+        "x": 990,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "025165be2a87bf86",
+        "type": "change",
+        "z": "feeder_tab_t5",
+        "name": "Báo khay cạn",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "LƯU Ý: Khay đã cạn. Xin hãy nạp thêm thức ăn!",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 780,
+        "y": 200,
+        "wires": [
+            [
+                "0106fb73c73f2be4",
+                "7765a81eb227ec8f"
+            ]
+        ]
+    },
+    {
+        "id": "0106fb73c73f2be4",
+        "type": "ui_toast",
+        "z": "feeder_tab_t5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "orange",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "THÔNG BÁO",
+        "name": "",
+        "x": 990,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "a2ab18fda2df4807",
+        "type": "change",
+        "z": "feeder_tab_t5",
+        "name": "Báo khay đầy",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "CẢNH BÁO: Khay đã đầy! Không thể xả thêm.",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 780,
+        "y": 280,
+        "wires": [
+            [
+                "3b017b395b588a40",
+                "7765a81eb227ec8f"
+            ]
+        ]
+    },
+    {
+        "id": "3b017b395b588a40",
+        "type": "ui_toast",
+        "z": "feeder_tab_t5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "red",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "CẢNH BÁO HỆ THỐNG",
+        "name": "",
+        "x": 1050,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "7765a81eb227ec8f",
+        "type": "ui_template",
+        "z": "feeder_tab_t5",
+        "group": "650c5260953429da",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<div style=\"border-radius: 12px; padding: 25px 15px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: 0.3s;\"\n    ng-style=\"{'background-color': msg.payload ? '#ffebee' : '#e8f5e9', 'border': msg.payload ? '2px solid #ffcdd2' : '2px solid #c8e6c9'}\">\n\n    <div ng-style=\"{'color': msg.payload ? '#c62828' : '#2e7d32'}\"\n        style=\"font-size: 24px; font-weight: 900; text-transform: uppercase; margin-bottom: 12px;\">\n        <span ng-show=\"!msg.payload\">✅ HỆ THỐNG ỔN ĐỊNH</span>\n        <span ng-show=\"msg.payload && msg.payload.includes('đầy')\">⚠️ KHAY ĐÃ ĐẦY</span>\n        <span ng-show=\"msg.payload && msg.payload.includes('cạn')\">⚠️ CẠN THỨC ĂN</span>\n        <span ng-show=\"msg.payload && msg.payload.includes('Kẹt')\">🚨 KẸT ĐỘNG CƠ</span>\n    </div>\n\n    <div style=\"color: #555; font-size: 16px; font-weight: 500;\">\n        {{msg.payload ? msg.payload : 'Hệ thống đang hoạt động bình thường, không có lỗi ngoại lệ.'}}\n    </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1260,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c3cc6e67a9ddc08b",
+        "type": "ui_chart",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "f148b4615d232b32",
+        "order": 1,
+        "width": 15,
+        "height": 4,
+        "label": "Gram",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "step",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "50",
+        "removeOlder": "1",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "86400",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 810,
+        "y": 840,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0ecd629cd7d3c773",
+        "type": "sqlite",
+        "z": "feeder_tab_t5",
+        "mydb": "a1b68888e2b60df5",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "",
+        "x": 1070,
+        "y": 720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6e94f302b98fe193",
+        "type": "inject",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "CREATE TABLE IF NOT EXISTS feeding_log (id INTEGER PRIMARY KEY AUTOINCREMENT, thoi_gian DATETIME DEFAULT CURRENT_TIMESTAMP, khoi_luong INTEGER, trang_thai TEXT);",
+        "x": 1030,
+        "y": 780,
+        "wires": [
+            [
+                "0ecd629cd7d3c773"
+            ]
+        ]
+    },
+    {
+        "id": "54ea5c9d79d8f619",
+        "type": "function",
+        "z": "feeder_tab_t5",
+        "name": "Ghi log SQLite",
+        "func": "var weight = msg.payload.weight;\nvar state = msg.payload.state;\nvar status = \"Cập nhật khối lượng\";\n\nif (state === \"ERROR_JAMMED\") {\n    status = \"LỖI: Kẹt động cơ / Quá thời gian xả\";\n} else if (state === \"WARNING_FULL\" || weight >= 49) {\n    status = \"Cảnh báo: Khay đầy\";\n} else if (state === \"EMPTY_WARNING\" || weight <= 9) {\n    status = \"Cảnh báo: Cạn thức ăn\";\n}\n\nmsg.topic = \"INSERT INTO feeding_log (khoi_luong, trang_thai) VALUES (\" + weight + \", '\" + status + \"');\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 780,
+        "wires": [
+            [
+                "0ecd629cd7d3c773"
+            ]
+        ]
+    },
+    {
+        "id": "5b85d315bce2b4cc",
+        "type": "inject",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "SELECT datetime(thoi_gian, 'localtime') AS thoi_gian, khoi_luong FROM (SELECT id, thoi_gian, khoi_luong FROM feeding_log ORDER BY id DESC LIMIT 200) AS sub ORDER BY id ASC;",
+        "x": 150,
+        "y": 840,
+        "wires": [
+            [
+                "714688df5c9c7721"
+            ]
+        ]
+    },
+    {
+        "id": "714688df5c9c7721",
+        "type": "sqlite",
+        "z": "feeder_tab_t5",
+        "mydb": "a1b68888e2b60df5",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "",
+        "x": 350,
+        "y": 840,
+        "wires": [
+            [
+                "27f82e0eace188d2"
+            ]
+        ]
+    },
+    {
+        "id": "27f82e0eace188d2",
+        "type": "function",
+        "z": "feeder_tab_t5",
+        "name": "function 2",
+        "func": "if (!msg.payload || msg.payload.length === 0) return null;\n\n// Làm mới khung biểu đồ trước khi nạp lại lịch sử\nnode.send({ payload: [] });\n\nfor (var i = 0; i < msg.payload.length; i++) {\n    var record = msg.payload[i];\n    node.send({\n        topic: \"Khối lượng\",\n        payload: record.khoi_luong,\n        timestamp: new Date(record.thoi_gian.replace(\" \", \"T\")).getTime()\n    });\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 840,
+        "wires": [
+            [
+                "c3cc6e67a9ddc08b"
+            ]
+        ]
+    },
+    {
+        "id": "310b2dedb0e433c8",
+        "type": "ui_button",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "group": "36e9333872222e88",
+        "order": 5,
+        "width": 16,
+        "height": 1,
+        "passthru": false,
+        "label": "LỊCH SỬ LOG",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 840,
+        "y": 1000,
+        "wires": [
+            [
+                "98159202d3e711d5"
+            ]
+        ]
+    },
+    {
+        "id": "98159202d3e711d5",
+        "type": "change",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"tab\": \"LỊCH SỬ LOG\"}",
+                "tot": "json"
+            },
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "SELECT datetime(thoi_gian, 'localtime') AS thoi_gian, khoi_luong, trang_thai FROM feeding_log ORDER BY id DESC LIMIT 50;",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1040,
+        "y": 1000,
+        "wires": [
+            [
+                "70be2a78d7aace9a",
+                "b86bcb0a69f33da8"
+            ]
+        ]
+    },
+    {
+        "id": "70be2a78d7aace9a",
+        "type": "ui_ui_control",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "events": "all",
+        "x": 1320,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "403a808be48b7d89",
+        "type": "sqlite",
+        "z": "feeder_tab_t5",
+        "mydb": "a1b68888e2b60df5",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "",
+        "x": 1370,
+        "y": 940,
+        "wires": [
+            [
+                "7cd20bf9b32877fa",
+                "4273c78e35533628"
+            ]
+        ]
+    },
+    {
+        "id": "7cd20bf9b32877fa",
+        "type": "ui_table",
+        "z": "feeder_tab_t5",
+        "group": "7f8471dc4457c0f5",
+        "name": "",
+        "order": 1,
+        "width": "16",
+        "height": "16",
+        "columns": [
+            {
+                "field": "thoi_gian",
+                "title": "Thời gian",
+                "width": "",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "khoi_luong",
+                "title": "Khối lượng (gram)",
+                "width": "",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            },
+            {
+                "field": "trang_thai",
+                "title": "Trạng thái hệ thống",
+                "width": "",
+                "align": "center",
+                "formatter": "plaintext",
+                "formatterParams": {
+                    "target": "_blank"
+                }
+            }
+        ],
+        "outputs": 0,
+        "cts": false,
+        "x": 1510,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "b86bcb0a69f33da8",
+        "type": "delay",
+        "z": "feeder_tab_t5",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "0.5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 1330,
+        "y": 860,
+        "wires": [
+            [
+                "403a808be48b7d89"
+            ]
+        ]
+    },
+    {
+        "id": "4273c78e35533628",
+        "type": "debug",
+        "z": "feeder_tab_t5",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1620,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "585c1ed1bec24ce9",
+        "type": "function",
+        "z": "feeder_tab_t5",
+        "name": "function 1",
+        "func": "var state = msg.payload.state;\nvar weight = msg.payload.weight;\n\n// Khóa trạng thái lỗi kẹt để không bị tin Telemetry ghi đè về xanh\nif (state === \"ERROR_JAMMED\") {\n    flow.set(\"isJammed\", true);\n    return null;\n}\n\n// Mở khóa khi người dùng RESET khay về 0g hoặc khi máy xả hạt bình thường trở lại\nif (state === \"FEEDING\" || weight <= 0) {\n    flow.set(\"isJammed\", false);\n}\n\n// Chỉ trả khung về xanh khi không bị khóa lỗi kẹt và khối lượng nằm trong vùng an toàn\nif (!flow.get(\"isJammed\") && weight >= 10 && weight <= 49) {\n    msg.payload = \"\";\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 120,
+        "wires": [
+            [
+                "7765a81eb227ec8f"
+            ]
+        ]
+    },
+    {
+        "id": "b1385efe4d73c349",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-sqlite": "2.0.1",
+            "node-red-node-ui-table": "0.4.5"
+        }
+    }
+]
