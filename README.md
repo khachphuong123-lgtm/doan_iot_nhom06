@@ -25,7 +25,7 @@
 ---
 
 ## 🏗️ Kiến trúc hệ thống (4 tầng)
-<img width="886" height="707" alt="image" src="https://github.com/user-attachments/assets/0cb8a12b-42dc-4fd2-b416-79227ae7741b" />
+<img width="885" height="707" alt="image" src="https://github.com/user-attachments/assets/385e6e99-a26b-497c-b79e-74c9de4350f8" />
 
 ---
 
