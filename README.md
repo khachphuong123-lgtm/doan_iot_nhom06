@@ -1,4 +1,4 @@
-# 🐾 Hệ thống Máy cho thú cưng ăn
+# Hệ thống Máy cho thú cưng ăn
 
 ![ESP32](https://img.shields.io/badge/ESP32-PlatformIO-blue?logo=espressif)
 ![Wokwi](https://img.shields.io/badge/Simulation-Wokwi-green)
@@ -10,7 +10,7 @@
 
 ---
 
-## ✨ Tính năng nổi bật
+## 1. Tính năng nổi bật
 
 - **Điều khiển xả định lượng từ xa:** Hỗ trợ xả nhanh theo mức `10g`, `20g`, `Xả đầy` và đặt lại trạng thái khay (`RESET`) trực tiếp trên Web Dashboard.
 - **Bảo vệ chống tràn & Nghỉ van an toàn:** Tự động từ chối mở van khi khay đạt ngưỡng đầy (`50g`), cắt giảm mục tiêu nếu yêu cầu vượt sức chứa, và áp dụng thời gian nghỉ `3 giây` (`COOLDOWN`) sau mỗi lần xả để tránh nhận lệnh trùng.
@@ -24,12 +24,12 @@
 
 ---
 
-## 🏗️ Kiến trúc hệ thống (4 tầng)
+## 2. Kiến trúc hệ thống (4 tầng)
 <img width="885" height="707" alt="image" src="https://github.com/user-attachments/assets/385e6e99-a26b-497c-b79e-74c9de4350f8" />
 
 ---
 
-## 🔌 Phần cứng mô phỏng & Thông số kỹ thuật
+## 3. Phần cứng mô phỏng & Thông số kỹ thuật
 
 ### Sơ đồ chân kết nối (ESP32 trên Wokwi)
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 📡 Giao thức & Chủ đề MQTT (Topics)
+## 4.  Giao thức & Chủ đề MQTT (Topics)
 
 - **Broker:** HiveMQ Cloud — Port `8883` (MQTTS / TLS), `QoS 0`.
 
@@ -67,7 +67,7 @@
 
 ---
 
-## 📸 Giao diện & Minh họa
+## 5. Giao diện & Minh họa
 **Giao diện Web Dashboard:**
 <img width="941" height="910" alt="image" src="https://github.com/user-attachments/assets/62683651-0aad-4d68-9728-cc0d906b1477" />
 <br>
@@ -80,7 +80,7 @@
 
 ---
 
-## 📂 Cấu trúc thư mục gợi ý
+## 6. Cấu trúc thư mục gợi ý
 
 ```text
 smart-pet-feeder-iot/
@@ -97,7 +97,7 @@ smart-pet-feeder-iot/
 
 ---
 
-## 🚀 Hướng dẫn cài đặt & Chạy thử
+## 7. Hướng dẫn cài đặt & Chạy thử
 
 ### 1. Chuẩn bị HiveMQ Cloud
 1. Tạo một cluster miễn phí trên [HiveMQ Cloud](https://www.hivemq.com/mqtt-cloud-broker/).
@@ -125,7 +125,7 @@ smart-pet-feeder-iot/
 
 ---
 
-## 🧪 Kịch bản kiểm thử chính
+## 8. Kịch bản kiểm thử chính
 
 | STT | Kịch bản | Kết quả mong đợi | 
 | :-: | :--- | :--- | 
@@ -139,7 +139,7 @@ smart-pet-feeder-iot/
 
 ---
 
-## 👥 Thành viên thực hiện (Nhóm 06)
+## 9. Thành viên thực hiện (Nhóm 06)
 
 | Thành viên | Phụ trách chính |
 | :--- | :--- |
